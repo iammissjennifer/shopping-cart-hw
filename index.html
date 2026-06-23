@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Job Passcard - My Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <div class="navbar">
+    <div class="logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M3 12l5 7L21 5" stroke="#2ecc8f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Job<span>Passcard</span>
+    </div>
+    <div class="nav-links">
+      <a href="#">ABOUT US</a>
+      <a href="#">PASSCARD</a>
+      <a href="#">PROFILE</a>
+    </div>
+    <div class="nav-right">
+      <span class="icon">🔍</span>
+      <span class="icon">🛒<span class="cart-badge">1</span></span>
+      <a href="#" style="color:#333; text-decoration:none;">LOGIN</a>
+      <div class="btn-signup">SIGN UP</div>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="cart-list">
+      <h1 class="title">My Cart</h1>
+
+      <div class="cart-item">
+        <div class="trash-btn">🗑</div>
+        <div class="thumb thumb-docs">
+          <div class="icon-doc">📄</div>
+          <b>Google Docs</b>
+          <small>Used for business</small>
+        </div>
+        <div class="item-info">
+          <div class="name">Google Docs</div>
+          <div class="level-row">
+            <div class="dots">
+              <div class="dot filled"></div>
+              <div class="dot filled"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="level-select" onclick="document.getElementById('dropdown1').classList.toggle('show')">
+              LV 1-3 ▲
+              <div class="level-dropdown" id="dropdown1" style="display:none;">
+                <div>LV 1-3</div>
+                <div class="active">LV 2-3 ✓</div>
+                <div>LV 3-3</div>
+              </div>
+            </div>
+          </div>
+          <div class="price">THB 150</div>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <div class="trash-btn">🗑</div>
+        <div class="thumb thumb-slides">
+          <div class="icon-doc">📄</div>
+          <b>Google Slides</b>
+          <small>Used for business</small>
+        </div>
+        <div class="item-info">
+          <div class="name">Google Slides</div>
+          <div class="level-row">
+            <div class="dots">
+              <div class="dot filled"></div>
+              <div class="dot filled"></div>
+              <div class="dot filled"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="level-select">LV 3/4 ▾</div>
+          </div>
+          <div class="price">THB 150</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="order-info">
+      <h2>Order Info</h2>
+      <div class="row">
+        <span>Subtotal</span>
+        <span>THB 300</span>
+      </div>
+      <div class="promo-row">
+        <input type="text" placeholder="🎫  Promotion code">
+        <button class="btn-apply">APPLY</button>
+      </div>
+      <hr>
+      <div class="total-row">
+        <span>Total payment</span>
+        <span>THB 300</span>
+      </div>
+      <button class="btn-checkout">LOG IN TO CHECKOUT</button>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.level-select')){
+      document.getElementById('dropdown1').style.display='none';
+    } else {
+      document.getElementById('dropdown1').style.display='block';
+    }
+  });
+</script>
+</body>
+</html>
